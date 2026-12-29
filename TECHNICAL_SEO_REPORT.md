@@ -3,16 +3,15 @@
 ## What this run changed
 
 - `sitemap.xml`: sitemap with 9 URLs
-- `robots.txt`: allowed 13 AI crawlers
-- Skipped https://cnctme.vercel.app/people: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
-- Skipped https://cnctme.vercel.app/signup: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
-- Skipped https://cnctme.vercel.app/privacy: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
-- Skipped https://cnctme.vercel.app/terms: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
-- Skipped https://cnctme.vercel.app/about: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
-- Skipped https://cnctme.vercel.app/: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
-- Skipped https://cnctme.vercel.app/companies: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
-- Skipped https://cnctme.vercel.app/login: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
 - Skipped https://cnctme.vercel.app/jobs: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
+- Skipped https://cnctme.vercel.app/people: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
+- Skipped https://cnctme.vercel.app/privacy: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
+- Skipped https://cnctme.vercel.app/: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
+- Skipped https://cnctme.vercel.app/signup: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
+- Skipped https://cnctme.vercel.app/companies: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
+- Skipped https://cnctme.vercel.app/about: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
+- Skipped https://cnctme.vercel.app/login: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
+- Skipped https://cnctme.vercel.app/terms: no matching .html file in the repo (built or server-rendered sites need a framework-specific fixer)
 
 ## AI Rendering & Content Accessibility (AEO Parameter 8)
 
@@ -22,15 +21,15 @@ elements excluded):
 
 | URL | HTTP | Words without JS | Words rendered | Verdict |
 |---|---|---|---|---|
-| https://cnctme.vercel.app/people | 200 | 0 | 249 | js_dependent |
-| https://cnctme.vercel.app/signup | 200 | 0 | 55 | js_dependent |
-| https://cnctme.vercel.app/privacy | 200 | 0 | 316 | js_dependent |
-| https://cnctme.vercel.app/terms | 200 | 0 | 339 | js_dependent |
-| https://cnctme.vercel.app/about | 200 | 0 | 295 | js_dependent |
-| https://cnctme.vercel.app/ | 200 | 0 | 386 | js_dependent |
-| https://cnctme.vercel.app/companies | 200 | 0 | 82 | js_dependent |
-| https://cnctme.vercel.app/login | 200 | 0 | 46 | js_dependent |
 | https://cnctme.vercel.app/jobs | 200 | 0 | 175 | js_dependent |
+| https://cnctme.vercel.app/people | 200 | 0 | 249 | js_dependent |
+| https://cnctme.vercel.app/privacy | 200 | 0 | 316 | js_dependent |
+| https://cnctme.vercel.app/ | 200 | 0 | 437 | js_dependent |
+| https://cnctme.vercel.app/signup | 200 | 0 | 55 | js_dependent |
+| https://cnctme.vercel.app/companies | 200 | 0 | 1352 | js_dependent |
+| https://cnctme.vercel.app/about | 200 | 0 | 295 | js_dependent |
+| https://cnctme.vercel.app/login | 200 | 0 | 46 | js_dependent |
+| https://cnctme.vercel.app/terms | 200 | 0 | 339 | js_dependent |
 
 Pages marked js_dependent / partly_js build their content in the browser. AI crawlers
 see little or none of it. Render that content on the server (Next.js server components,
@@ -44,15 +43,15 @@ static generation, or pre-rendering) — no robots.txt or sitemap change can fix
 
 | URL | HTTPS | Notes |
 |---|---|---|
-| https://cnctme.vercel.app/people | ✅ | had no canonical tag |
-| https://cnctme.vercel.app/signup | ✅ | had no canonical tag |
-| https://cnctme.vercel.app/privacy | ✅ | had no canonical tag |
-| https://cnctme.vercel.app/terms | ✅ | had no canonical tag |
-| https://cnctme.vercel.app/about | ✅ | had no canonical tag |
-| https://cnctme.vercel.app/ | ✅ | had no canonical tag |
-| https://cnctme.vercel.app/companies | ✅ | had no canonical tag |
-| https://cnctme.vercel.app/login | ✅ | had no canonical tag |
 | https://cnctme.vercel.app/jobs | ✅ | had no canonical tag |
+| https://cnctme.vercel.app/people | ✅ | had no canonical tag |
+| https://cnctme.vercel.app/privacy | ✅ | had no canonical tag |
+| https://cnctme.vercel.app/ | ✅ | had no canonical tag |
+| https://cnctme.vercel.app/signup | ✅ | had no canonical tag |
+| https://cnctme.vercel.app/companies | ✅ | had no canonical tag |
+| https://cnctme.vercel.app/about | ✅ | had no canonical tag |
+| https://cnctme.vercel.app/login | ✅ | had no canonical tag |
+| https://cnctme.vercel.app/terms | ✅ | had no canonical tag |
 
 ## What to expect in the next audit
 
